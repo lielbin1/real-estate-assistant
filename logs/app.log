@@ -1,0 +1,91 @@
+2026-03-13 12:41:29 - root - INFO - Logging initialized successfully
+2026-03-13 12:41:30 - agents.router_agent - INFO - Router Agent received message: What's the rent for 123 Main Street?
+2026-03-13 12:41:32 - agents.router_agent - INFO - ======================================================================
+2026-03-13 12:41:32 - agents.router_agent - INFO - ROUTER AGENT - ROUTING DECISION
+2026-03-13 12:41:32 - agents.router_agent - INFO - ======================================================================
+2026-03-13 12:41:32 - agents.router_agent - INFO - User Message: What's the rent for 123 Main Street?
+2026-03-13 12:41:32 - agents.router_agent - INFO - Category: unsupported
+2026-03-13 12:41:32 - agents.router_agent - INFO - Reasoning: The request asks for rent information, which is not available in the dataset as it does not contain property addresses or rental prices.
+2026-03-13 12:41:32 - agents.router_agent - INFO - Confidence: high
+2026-03-13 12:41:32 - agents.router_agent - INFO - Next Agent: error_handler
+2026-03-13 12:41:32 - agents.router_agent - INFO - ======================================================================
+2026-03-13 12:41:32 - agents.router_agent - INFO - Router Agent received message: Calculate the profit and loss for 456 Oak Avenue
+2026-03-13 12:41:33 - agents.router_agent - INFO - ======================================================================
+2026-03-13 12:41:33 - agents.router_agent - INFO - ROUTER AGENT - ROUTING DECISION
+2026-03-13 12:41:33 - agents.router_agent - INFO - ======================================================================
+2026-03-13 12:41:33 - agents.router_agent - INFO - User Message: Calculate the profit and loss for 456 Oak Avenue
+2026-03-13 12:41:33 - agents.router_agent - INFO - Category: property_pnl
+2026-03-13 12:41:33 - agents.router_agent - INFO - Reasoning: The user is asking for the profit and loss specifically for one property, 456 Oak Avenue.
+2026-03-13 12:41:33 - agents.router_agent - INFO - Confidence: high
+2026-03-13 12:41:33 - agents.router_agent - INFO - Next Agent: extraction_agent
+2026-03-13 12:41:33 - agents.router_agent - INFO - ======================================================================
+2026-03-13 12:41:33 - agents.router_agent - INFO - Router Agent received message: Show me all properties
+2026-03-13 12:41:34 - agents.router_agent - INFO - ======================================================================
+2026-03-13 12:41:34 - agents.router_agent - INFO - ROUTER AGENT - ROUTING DECISION
+2026-03-13 12:41:34 - agents.router_agent - INFO - ======================================================================
+2026-03-13 12:41:34 - agents.router_agent - INFO - User Message: Show me all properties
+2026-03-13 12:41:34 - agents.router_agent - INFO - Category: unsupported
+2026-03-13 12:41:34 - agents.router_agent - INFO - Reasoning: The request is asking to show all properties, which is not supported as the dataset does not contain property details.
+2026-03-13 12:41:34 - agents.router_agent - INFO - Confidence: high
+2026-03-13 12:41:34 - agents.router_agent - INFO - Next Agent: error_handler
+2026-03-13 12:41:34 - agents.router_agent - INFO - ======================================================================
+2026-03-13 12:41:34 - agents.router_agent - INFO - Router Agent received message: Compare expenses for 123 Main St and 456 Oak Ave
+2026-03-13 12:41:35 - agents.router_agent - INFO - ======================================================================
+2026-03-13 12:41:35 - agents.router_agent - INFO - ROUTER AGENT - ROUTING DECISION
+2026-03-13 12:41:35 - agents.router_agent - INFO - ======================================================================
+2026-03-13 12:41:35 - agents.router_agent - INFO - User Message: Compare expenses for 123 Main St and 456 Oak Ave
+2026-03-13 12:41:35 - agents.router_agent - INFO - Category: property_comparison
+2026-03-13 12:41:35 - agents.router_agent - INFO - Reasoning: The user is asking to compare expenses for two specific properties, which fits the property_comparison category.
+2026-03-13 12:41:35 - agents.router_agent - INFO - Confidence: high
+2026-03-13 12:41:35 - agents.router_agent - INFO - Next Agent: extraction_agent
+2026-03-13 12:41:35 - agents.router_agent - INFO - ======================================================================
+2026-03-13 12:41:35 - agents.router_agent - INFO - Router Agent received message: What's the rent?
+2026-03-13 12:41:36 - agents.router_agent - INFO - ======================================================================
+2026-03-13 12:41:36 - agents.router_agent - INFO - ROUTER AGENT - ROUTING DECISION
+2026-03-13 12:41:36 - agents.router_agent - INFO - ======================================================================
+2026-03-13 12:41:36 - agents.router_agent - INFO - User Message: What's the rent?
+2026-03-13 12:41:36 - agents.router_agent - INFO - Category: unsupported
+2026-03-13 12:41:36 - agents.router_agent - INFO - Reasoning: The request for 'rent' does not specify a property or time period, and the dataset does not contain rental information.
+2026-03-13 12:41:36 - agents.router_agent - INFO - Confidence: high
+2026-03-13 12:41:36 - agents.router_agent - INFO - Next Agent: error_handler
+2026-03-13 12:41:36 - agents.router_agent - INFO - ======================================================================
+2026-03-13 12:41:36 - agents.router_agent - INFO - Router Agent received message: Tell me a joke
+2026-03-13 12:41:37 - agents.router_agent - INFO - ======================================================================
+2026-03-13 12:41:37 - agents.router_agent - INFO - ROUTER AGENT - ROUTING DECISION
+2026-03-13 12:41:37 - agents.router_agent - INFO - ======================================================================
+2026-03-13 12:41:37 - agents.router_agent - INFO - User Message: Tell me a joke
+2026-03-13 12:41:37 - agents.router_agent - INFO - Category: unsupported
+2026-03-13 12:41:37 - agents.router_agent - INFO - Reasoning: The request is for a joke, which is outside the scope of real estate financial analysis.
+2026-03-13 12:41:37 - agents.router_agent - INFO - Confidence: high
+2026-03-13 12:41:37 - agents.router_agent - INFO - Next Agent: error_handler
+2026-03-13 12:41:37 - agents.router_agent - INFO - ======================================================================
+2026-03-13 12:41:37 - agents.router_agent - INFO - Router Agent received message: What's the weather today?
+2026-03-13 12:41:40 - agents.router_agent - INFO - ======================================================================
+2026-03-13 12:41:40 - agents.router_agent - INFO - ROUTER AGENT - ROUTING DECISION
+2026-03-13 12:41:40 - agents.router_agent - INFO - ======================================================================
+2026-03-13 12:41:40 - agents.router_agent - INFO - User Message: What's the weather today?
+2026-03-13 12:41:40 - agents.router_agent - INFO - Category: unsupported
+2026-03-13 12:41:40 - agents.router_agent - INFO - Reasoning: The request is about the weather, which is not related to real estate financial analysis and is outside the scope of the available dataset.
+2026-03-13 12:41:40 - agents.router_agent - INFO - Confidence: high
+2026-03-13 12:41:40 - agents.router_agent - INFO - Next Agent: error_handler
+2026-03-13 12:41:40 - agents.router_agent - INFO - ======================================================================
+2026-03-13 12:41:40 - agents.router_agent - INFO - Router Agent received message: Show me the total expenses for all assets
+2026-03-13 12:41:41 - agents.router_agent - INFO - ======================================================================
+2026-03-13 12:41:41 - agents.router_agent - INFO - ROUTER AGENT - ROUTING DECISION
+2026-03-13 12:41:41 - agents.router_agent - INFO - ======================================================================
+2026-03-13 12:41:41 - agents.router_agent - INFO - User Message: Show me the total expenses for all assets
+2026-03-13 12:41:41 - agents.router_agent - INFO - Category: portfolio_pnl
+2026-03-13 12:41:41 - agents.router_agent - INFO - Reasoning: The user is asking for total expenses across all assets, which falls under aggregate financial metrics for the entire portfolio.
+2026-03-13 12:41:41 - agents.router_agent - INFO - Confidence: high
+2026-03-13 12:41:41 - agents.router_agent - INFO - Next Agent: extraction_agent
+2026-03-13 12:41:41 - agents.router_agent - INFO - ======================================================================
+2026-03-13 12:41:41 - agents.router_agent - INFO - Router Agent received message: What are the property details for apartment 5B?
+2026-03-13 12:41:42 - agents.router_agent - INFO - ======================================================================
+2026-03-13 12:41:42 - agents.router_agent - INFO - ROUTER AGENT - ROUTING DECISION
+2026-03-13 12:41:42 - agents.router_agent - INFO - ======================================================================
+2026-03-13 12:41:42 - agents.router_agent - INFO - User Message: What are the property details for apartment 5B?
+2026-03-13 12:41:42 - agents.router_agent - INFO - Category: unsupported
+2026-03-13 12:41:42 - agents.router_agent - INFO - Reasoning: The request asks for property details, which are not available in the dataset.
+2026-03-13 12:41:42 - agents.router_agent - INFO - Confidence: high
+2026-03-13 12:41:42 - agents.router_agent - INFO - Next Agent: error_handler
+2026-03-13 12:41:42 - agents.router_agent - INFO - ======================================================================

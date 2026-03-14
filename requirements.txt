@@ -1,0 +1,18 @@
+# Backend dependencies 
+langgraph>=0.0.50 
+langchain>=0.1.0 
+langchain-openai>=0.1.0 
+langchain-ollama>=0.1.0 
+langchain-community>=0.1.0 
+python-dotenv>=1.0.0 
+pandas>=2.0.0 
+pyarrow>=14.0.0 
+rapidfuzz>=3.0.0 
+
+# Frontend dependencies 
+
+streamlit>=1.30.0 
+# Development dependencies 
+pytest>=7.4.0 
+black>=23.0.0 
+flake8>=6.1.0
